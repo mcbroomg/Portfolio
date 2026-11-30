@@ -35,3 +35,24 @@ main{
     margin: auto;
     padding: 1rem;
 }
+.gowun-dodum-regular {
+  font-family: "Gowun Dodum", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+main p{
+    font-family: "gowun dodum", sans-serif;
+}
+ul{
+    font-family: "gowun dodum", sans-serif;
+}
+.link{
+    font-family: "gowun dodum", sans-serif;
+    color: #17212b;
+}
+.gallery img{
+    max-width: 37rem;
+}
+.class img{
+    max-width: 100%;
+}
