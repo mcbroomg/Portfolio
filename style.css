@@ -52,7 +52,18 @@ ul{
 }
 .gallery img{
     max-width: 37rem;
+    padding: 1.4rem;
 }
-.class img{
+.me img{
     max-width: 100%;
+}
+.contact img{
+    max-width: 10rem;
+}
+.content img{
+    max-width: 100%;
+}
+.banners img{
+    max-width: 17.7rem;
+    padding: 1rem;
 }
